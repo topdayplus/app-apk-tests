@@ -1,0 +1,6 @@
+echo *.tmp
+echo *.log
+echo .idea/
+echo .vscode/
+echo Thumbs.db
+echo desktop.ini
